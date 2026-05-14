@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit+ Italia | La Rivoluzione del Fitness Automatizzato</title>
+    <meta name="description" content="Apri il tuo club Fit+ e gestiscilo da remoto. Il franchising fitness numero 1 in Europa completamente automatizzato.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-fit">fit</span><span class="logo-plus">+</span>
+            </a>
+            <div class="nav-links">
+                <a href="#franchising" class="nav-link">Franchising</a>
+                <a href="#vantaggi" class="nav-link">Vantaggi</a>
+                <a href="#club" class="nav-link">Trova un Club</a>
+                <a href="#contatti" class="btn btn-primary">Registrati al Webinar</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <!-- The background image generated earlier can be used here or just CSS gradients if unavailable. Let's use CSS for now and add image via style later -->
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="badge fade-up">IL FUTURO DEL FITNESS È QUI</div>
+            <h1 class="hero-title fade-up">
+                La Rivoluzione del <br>
+                <span class="text-gradient">Fitness Automatizzato</span>
+            </h1>
+            <p class="hero-subtitle fade-up">
+                Apri la tua palestra senza personale. Gestisci tutto da remoto dedicando solo poche ore a settimana. ROI fino al 51,5%.
+            </p>
+            <div class="hero-cta fade-up">
+                <a href="#contatti" class="btn btn-glow">
+                    <span>Scopri il Franchising</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+                <a href="#club" class="btn btn-outline">Trova il tuo Club</a>
+            </div>
+            
+            <div class="hero-stats fade-up">
+                <div class="stat-item">
+                    <h3 class="stat-number">300+</h3>
+                    <p class="stat-label">Club in Europa</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3 class="stat-number">11</h3>
+                    <p class="stat-label">Nazioni Attive</p>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <h3 class="stat-number">0</h3>
+                    <p class="stat-label">Dipendenti Necessari</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scorri per esplorare</span>
+        </div>
+    </header>
+
+    <!-- Problem / Solution Section -->
+    <section class="section dark-section" id="franchising">
+        <div class="container">
+            <div class="grid-2">
+                <div class="text-content">
+                    <h2 class="section-title reveal-text">Elimina il problema numero 1: <span class="text-gradient">i costi del personale.</span></h2>
+                    <p class="lead">Il modello di business innovativo basato su palestre completamente automatizzate e digitalizzate.</p>
+                    
+                    <ul class="feature-list">
+                        <li>
+                            <div class="feature-icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h4>Lavori poche ore a settimana</h4>
+                                <p>La palestra procede in autonomia, ti bastano poche ore per il marketing.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i data-lucide="trending-up"></i></div>
+                            <div>
+                                <h4>ROI dal 11,5% al 51,5%</h4>
+                                <p>Un investimento minimo per un guadagno nettamente sopra la media.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i data-lucide="smartphone"></i></div>
+                            <div>
+                                <h4>Controllo Totale da Remoto</h4>
+                                <p>Gestione abbonamenti e ingressi completamente automatizzata tramite app.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="visual-content relative">
+                    <!-- Placeholder for the ROI image generated earlier -->
+                    <div class="glass-card mockup-card">
+                        <div class="mockup-header">
+                            <span>Dashboard Fit+</span>
+                            <div class="dots"><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="chart-mockup">
+                                <div class="bar h-30"></div>
+                                <div class="bar h-50"></div>
+                                <div class="bar h-70"></div>
+                                <div class="bar h-100 highlight"></div>
+                            </div>
+                            <div class="metrics">
+                                <div class="metric">
+                                    <span class="label">Nuovi iscritti</span>
+                                    <span class="value">+42%</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="label">Costi Personale</span>
+                                    <span class="value highlight">€ 0.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-badge">
+                        <i data-lucide="check-circle" class="text-green"></i>
+                        <span>100% Automatizzato</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Vantaggi -->
+    <section class="section" id="vantaggi">
+        <div class="container text-center">
+            <h2 class="section-title reveal-text">Tutto quello che serve, <span class="text-gradient">pensiamo a tutto noi.</span></h2>
+            <p class="section-subtitle">Dalla ricerca della location all'apertura, il franchising fit+ ti supporta in ogni fase.</p>
+            
+            <div class="grid-3 mt-5">
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="map-pin"></i></div>
+                    <h3>Location Esclusiva</h3>
+                    <p>Ricerca locali e identificazione di comuni senza concorrenza (oltre 1860 comuni disponibili in Italia).</p>
+                </div>
+                
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="dumbbell"></i></div>
+                    <h3>Attrezzature Premium</h3>
+                    <p>Fornitura completa di macchinari all'avanguardia, spogliatoi e sistemi di sicurezza integrati.</p>
+                </div>
+                
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="cpu"></i></div>
+                    <h3>Automazione Totale</h3>
+                    <p>Software gestionale avanzato per abbonamenti, accessi e amministrazione del centro.</p>
+                </div>
+                
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="megaphone"></i></div>
+                    <h3>Marketing IA</h3>
+                    <p>Piano marketing basato su Intelligenza Artificiale per ottenere un flusso continuo di nuovi iscritti.</p>
+                </div>
+                
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="users"></i></div>
+                    <h3>Personal Trainer</h3>
+                    <p>Integrazione di 2 Personal Trainer (liberi professionisti) all'interno del centro senza costi fissi per te.</p>
+                </div>
+                
+                <div class="service-card hover-lift">
+                    <div class="card-icon"><i data-lucide="briefcase"></i></div>
+                    <h3>Supporto a 360°</h3>
+                    <p>Convenzioni con professionisti legali, fiscali e amministrativi e manuale operativo completo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video / Emotional Banner -->
+    <section class="emotional-banner">
+        <div class="banner-overlay"></div>
+        <div class="container text-center relative z-10">
+            <h2 class="banner-title">"Dare più tempo alla vita delle Persone"</h2>
+            <p class="banner-text">Creiamo reddito passivo per imprenditori, migliorando la qualità della vita con solo 70.000 € di investimento (incluso Marketing).</p>
+            <button class="btn btn-glow mt-4 play-btn">
+                <i data-lucide="play"></i>
+                <span>Guarda come funziona</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Club Locations -->
+    <section class="section dark-section" id="club">
+        <div class="container">
+            <div class="flex-between mb-4">
+                <h2 class="section-title m-0">I Nostri <span class="text-gradient">Club</span></h2>
+                <a href="#" class="link-arrow">Vedi tutti i club <i data-lucide="arrow-right"></i></a>
+            </div>
+            
+            <div class="club-slider">
+                <div class="club-card">
+                    <div class="club-image bg-arco"></div>
+                    <div class="club-info">
+                        <h3>Arco</h3>
+                        <a href="https://arco.fitplus-club.it" target="_blank" class="club-link">Visita il club <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+                
+                <div class="club-card">
+                    <div class="club-image bg-battipaglia"></div>
+                    <div class="club-info">
+                        <h3>Battipaglia</h3>
+                        <a href="https://battipaglia.fitplus-club.it" target="_blank" class="club-link">Visita il club <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+                
+                <div class="club-card">
+                    <div class="club-image bg-castelfranco"></div>
+                    <div class="club-info">
+                        <h3>Castelfranco Emilia</h3>
+                        <a href="https://castelfrancoemilia.fitplus-club.it" target="_blank" class="club-link">Visita il club <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Contact -->
+    <section class="section contact-section" id="contatti">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-content">
+                    <h2>Entra nella nuova era del fitness</h2>
+                    <p>Iscriviti ora al nostro webinar gratuito per scoprire come aprire il tuo club fit+ automatizzato e crearti una rendita passiva importante.</p>
+                </div>
+                <div class="cta-form-container">
+                    <form class="lead-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nome e Cognome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Telefono" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Registrati Gratis al Webinar</button>
+                        <p class="form-disclaimer">Accetto la <a href="#">Privacy Policy</a>. I miei dati sono al sicuro.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo mb-3">
+                        <span class="logo-fit">fit</span><span class="logo-plus">+</span>
+                    </a>
+                    <p>Il franchising fitness completamente automatizzato e senza personale. La rivoluzione del settore è arrivata.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Menu</h3>
+                    <ul>
+                        <li><a href="#franchising">Il Franchising</a></li>
+                        <li><a href="#vantaggi">Vantaggi</a></li>
+                        <li><a href="#club">I nostri Club</a></li>
+                        <li><a href="#contatti">Webinar Gratuito</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contatti</h3>
+                    <ul>
+                        <li><i data-lucide="map-pin"></i> Sede Legale Italia</li>
+                        <li><i data-lucide="mail"></i> info@fitplus-club.it</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 fit+ Italia. Tutti i diritti riservati. | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
